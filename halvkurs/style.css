@@ -83,7 +83,7 @@ h1{
     display: grid;
     grid-template-columns: repeat(2, 1fr);
 }
-
+/*Footer*/
 footer{
     display: block;
 }
@@ -94,7 +94,25 @@ footer{
     gap: 10px;
 }
 
+.footerNav a{
+    text-decoration: underline;
+    transition: color 0.5s;
+}
 
+.footerNav a:hover{
+    color: darkred;
+}
+
+.bottomofFooter{
+    text-align: center;
+    gap: 2.5px;
+}
+
+.bottomofFooter a{
+    text-decoration: underline;
+}
+
+/*End of Footer*/
 
 @media(min-width:600px){
 
