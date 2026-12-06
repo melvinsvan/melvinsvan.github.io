@@ -8,21 +8,24 @@ html{
     scroll-behavior: smooth;
 }
 
- nav{
+nav{
     border: 1px solid;
     min-height: 10vh;
     padding: 3%;
+    background-color: #111820;
 }
 
 header{
     border: 1px solid;
     padding: 12px 3%;
+    background-color: #111820;
 }
 
 main{
     border: 1px solid;
     min-height: 60vh;
     padding: 3%;
+    background-color: #202832;
 }
 
 main h2{
@@ -30,6 +33,7 @@ main h2{
     margin-left: 20px;
     margin-bottom: 5px;
     text-decoration: underline;
+    color: whitesmoke;
 }
 
 /*Meny*/
@@ -121,21 +125,21 @@ main h2{
 }
 
 .swiper-navBtn{
-    color: black;
+    color: #E8E2D6;
     transition: color 0.3s ease;
 }
 
 .swiper-navBtn:hover{
-    color: darkred;
+    color:  #B69A70;
 }
 
 .swiper-pagination-bullet{
-    background-color: darkgrey;
+    background-color: #E8E2D6;
     opacity: 1;
 }
 
 .swiper-pagination-bullet-active{
-    background-color: black;
+    background-color: #B69A70;
 }
 
 /*End of slider*/
@@ -147,7 +151,7 @@ nav{
 
 nav a{
     text-decoration: none;
-    color: black;
+    color: #E8E2D6;
     transition: color 0.5s;
 }
 
@@ -183,6 +187,7 @@ div.faq_footer{
 h1{
     display: grid;
     place-items: center;
+    color: white;
 }
 
 .buttons{
@@ -195,6 +200,7 @@ h1{
 footer {
     border-top: 2px solid black;
     text-align: center;
+    background-color: #111820;
 }
 
 .footer-content {
@@ -213,15 +219,18 @@ footer {
 
 .footer-column h2 {
     margin: 0 0 5px;
+    color: whitesmoke;
 }
 
 .footer-column p {
     margin: 0;
+    color: whitesmoke;
 }
 
 .footer-bottom {
     border-top: 2px solid black;
     padding: 15px;
+    color: whitesmoke;
 }
 
 .footer-bottom p {
@@ -231,7 +240,7 @@ footer {
 
 .footer-column a{
     text-decoration: none;
-    color: black;
+    color:  whitesmoke;
 }
 
 .footer-column a:hover{
@@ -239,7 +248,7 @@ footer {
 }
 
 .footer-bottom a{
-    color: black;
+    color:  whitesmoke;
 }
 
 /*End of Footer*/
