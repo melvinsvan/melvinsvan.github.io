@@ -5,7 +5,9 @@ function toggleMenu(){
 
 }
 
-
+document.querySelectorAll('.carousel').forEach((carousel, index) => {
+    carousel.style.setProperty('--anchor', `--carousel-${index}`);
+});
 
 
 
