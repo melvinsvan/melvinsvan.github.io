@@ -35,6 +35,13 @@ document.querySelectorAll(".slide-container").forEach((container) => {
             950: {
                 slidesPerView: 3,
             },
+            1250:{
+                slidesPerView: 4,
+            },
+            1600:{
+                slidesPerView: 5,
+            },
+            
         },
     });
 });
