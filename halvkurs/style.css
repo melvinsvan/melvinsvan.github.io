@@ -14,25 +14,15 @@ header, main, nav{
     padding: 3%;
 }
 
-main h2{
-    margin-top: 2em;
-    margin-left: 20px;
-    margin-bottom: 5px;
-    text-decoration: underline;
-}
-
 /*Cards*/
 
     .card{
-        scroll-snap-align: start;
-        flex: 0 0 20em;
         width: 275px;
-        aspect-ratio: 0.8;
+        height: 375px;
         background-color: #f0f0f0;
         border-radius: 12px;
         overflow: hidden;
         box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
-        margin: 5px 20px 20px 20px;
     }
 
     img{
@@ -51,80 +41,52 @@ main h2{
     }
 
     .card-content p{
-        font-size: 17px;
+        font-size: 15px;
         line-height: 1.3;
     }
 
     .card-content a{
-        font-size: 16px;
+        font-size: 14px;
+
     }
     
 /*End of Cards*/
 
-/*Scroll cards*/
+/*Slider*/
 
-.carousel{
+.slide-container{
+    max-width: 1120px;
     width: 100%;
-    overflow-x: auto;
-    margin: 3em auto;
-    display: flex;
-    gap: 1em;
-    scrollbar-width: none;
-    scroll-behavior: smooth;
-    anchor-name: var(--anchor);
-    scroll-snap-type: x mandatory;
-    scroll-marker-group: after;
+    margin: 0 auto;
+    padding: 40px 0;
 }
 
-.carousel::scroll-marker-group {
-    display: flex;
-    justify-content: center;
-    gap: 0.5em;
+.slide-content {
+    margin: 0 40px;
+    background-color: red;
+    overflow: hidden;
+    border-radius: 25px;
 }
 
-.card::scroll-marker {
-    content: '';
-    height: 1em;
-    width: 1em;
-    background-color: aqua;
-    border-radius: 50%;
+.swiper-navBtn{
+    color: black;
+    transition: color 0.3s ease;
 }
 
-.card::scroll-marker:target-current {
-    background-color: aliceblue;
+.swiper-navBtn:hover{
+    color: darkred;
 }
 
-.carousel::scroll-button(right), .carousel::scroll-button(left){
-    content: '→';
-    border: none;
-    background-color: palegoldenrod;
-    font-family: Consolas;
-    font-size: 2.5rem;
-    color: white;
-    height: 35px;
-    width: 35px;
-    border-radius: 50%;
-    padding-bottom: 0.1em;
-    cursor: pointer;
-    position: fixed;
-    position-anchor: var(--anchor);
-    position-area: right center;
-    translate: -50%;
+.swiper-pagination-bullet{
+    background-color: orange;
+    opacity: 1;
 }
 
-.carousel::scroll-button(left){
-    content: '←';
-    position-area: left center;
-    translate: 50%;
+.swiper-pagination-bullet-active{
+    background-color: red;
 }
 
-.carousel::scroll-button(right):disabled, .carousel::scroll-button(left):disabled{
-    opacity: 0.5;
-    cursor: auto;
-}
-
-/*Scroll cards*/
-
+/*End of slider*/
 nav{
     display: grid;
     gap: 20px;
@@ -155,6 +117,10 @@ nav a:hover{
 
 .hidden{
     display: none;
+}
+
+main{
+    min-height: 60vh;
 }
 
 div.faq_footer{
@@ -244,26 +210,7 @@ footer {
 
 }
 
-@media(max-width: 500px){
-    .card{
-        flex: 0 0 100%;
-    }
 
-   .card-content h3{
-        font-size: 35px;
-        margin-bottom: 8px;
-    }
-
-    .card-content p{
-        font-size: 20px;
-        line-height: 1.3;
-    }
-
-    .card-content a{
-        font-size: 16px;
-
-    }
-}
 
 
 
