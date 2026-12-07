@@ -8,11 +8,16 @@ html{
     scroll-behavior: smooth;
 }
 
+.title {
+    text-decoration: none;
+}
+
 nav{
-    border: 1px solid;
     min-height: 10vh;
     padding: 3%;
     background-color: #111820;
+    display: grid;
+    gap: 20px;
 }
 
 header{
@@ -144,11 +149,6 @@ main h2{
 
 /*End of slider*/
 
-nav{
-    display: grid;
-    gap: 20px;
-}
-
 nav a{
     text-decoration: none;
     color: #E8E2D6;
@@ -156,13 +156,15 @@ nav a{
 }
 
 nav a:hover{
-    color: darkred;
+    color: #B69A70;
+    text-decoration: underline;
 }
 
 .menuButton{
     border: none;
     background-color: transparent;
     font-size: 2rem;
+    color: whitesmoke;
 }
 
 .searchButton{
@@ -170,6 +172,7 @@ nav a:hover{
     border: none;
     font-size: 2rem;
     transform: rotate(-45deg);
+    color: whitesmoke;
 }
 
 .hidden{
@@ -188,6 +191,7 @@ h1{
     display: grid;
     place-items: center;
     color: white;
+    text-align: center;
 }
 
 .buttons{
